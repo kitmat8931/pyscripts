@@ -1,5 +1,5 @@
 # Scripts
-Useful scripts I'm making for quality of life improvements. Only one for now:
+Useful scripts I'm making for quality of life improvements.
 
 #### run-cpp-c.py
 Compiles and runs any c/cpp file.
