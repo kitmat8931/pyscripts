@@ -30,6 +30,7 @@ def main() -> None:
     subprocess.run(
         ["kitty", "+kitten", "icat", "--align", "center", "/tmp/qrcode.png"], check=True
     )
+    input()
 
 
 if __name__ == "__main__":
